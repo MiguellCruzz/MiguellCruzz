@@ -1,16 +1,11 @@
 <p align="center">
-  <a href="https://portfolio-miguellcruzz.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0:0d0d0f,55:1d1a10,100:b8860b&text=Miguel%20Cruz%20Ure%C3%B1a&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20Full%20Stack%20%C2%B7%20Integraciones%20%C2%B7%20Cloud&descSize=19&descAlignY=57&animation=fadeIn">
-      <img src="https://capsule-render.vercel.app/api?type=wave&height=260&section=header&color=0:0d0d0f,55:1d1a10,100:b8860b&text=Miguel%20Cruz%20Ure%C3%B1a&fontColor=ffffff&fontSize=58&fontAlignY=30&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20Full%20Stack%20%C2%B7%20Integraciones%20%C2%B7%20Cloud&descSize=19&descAlignY=49&animation=fadeIn" alt="Miguel Cruz Ureña · Ingeniería Informática · Full Stack · Integraciones · Cloud" width="100%">
-    </picture>
-  </a>
+  <a href="https://portfolio-miguellcruzz.vercel.app"><img src="assets/banner.png" alt="Miguel Cruz Ureña · Ingeniería Informática · Full Stack · Integraciones · Cloud" width="100%"></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1400&color=F5C518&center=true&vCenter=true&width=720&lines=Buscando+pr%C3%A1cticas+con+TFG+%C2%B7+febrero+2027;Hago+software+que+se+usa+de+verdad;Ciudad+Real+%C2%B7+remoto+o+h%C3%ADbrido">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1400&color=8A6A00&center=true&vCenter=true&width=720&lines=Buscando+pr%C3%A1cticas+con+TFG+%C2%B7+febrero+2027;Hago+software+que+se+usa+de+verdad;Ciudad+Real+%C2%B7+remoto+o+h%C3%ADbrido" alt="Buscando prácticas con TFG · febrero 2027">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiguellCruzz/MiguellCruzz/main/assets/lema-oscuro.png">
+    <img src="assets/lema-claro.png" alt="Buscando prácticas con TFG · febrero 2027 · Hago software que se usa de verdad · Ciudad Real · presencial, híbrido o remoto" width="100%">
   </picture>
 </p>
 
@@ -37,7 +32,7 @@ Hoy hago **software que usa gente de verdad**: un SaaS para restaurantes a punto
 - 🔍 **Abierto a prácticas con TFG o a mi primer empleo** desde febrero de 2027, en desarrollo web, integraciones, cloud o automatización
 
 > [!TIP]
-> **¿Tienes una vacante?** Estoy en Ciudad Real y puedo trabajar en remoto o en híbrido. [Escríbeme](mailto:miguel.digitaltech.ai@gmail.com) y te paso el CV o acceso al código de cualquier proyecto.
+> **¿Tienes una vacante?** Estoy en Ciudad Real y puedo trabajar en presencial, en híbrido o en remoto. [Escríbeme](mailto:miguel.digitaltech.ai@gmail.com) y te paso el CV o acceso al código de cualquier proyecto.
 
 ## 🚀 Proyectos
 
@@ -153,9 +148,4 @@ Cada proyecto tiene su escaparate con vídeo, capturas, arquitectura y cómo est
 - 🚀 Preparando el lanzamiento de Reserva360.
 - ☁️ Aprendiendo más cloud e infraestructura para completar la parte de sistemas.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0d0d0f,55:1d1a10,100:b8860b">
-    <img src="https://capsule-render.vercel.app/api?type=wave&height=120&section=footer&color=0:0d0d0f,55:1d1a10,100:b8860b" alt="" width="100%">
-  </picture>
-</p>
+<p align="center"><img src="assets/pie.png" alt="" width="100%"></p>
