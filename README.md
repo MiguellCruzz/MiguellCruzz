@@ -41,42 +41,42 @@ Cada proyecto tiene su escaparate con vídeo, capturas, arquitectura y cómo est
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/MiguellCruzz/Reserva360"><img src="assets/proyecto-reserva360.jpg" alt="Reserva360"></a>
-<h3><a href="https://github.com/MiguellCruzz/Reserva360">Reserva360</a></h3>
+<a href="https://github.com/MiguellCruzz/Escaparate-Reserva360"><img src="assets/proyecto-reserva360.jpg" alt="Reserva360"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Reserva360">Reserva360</a></h3>
 <sub><b>SaaS para restaurantes</b> · A punto de lanzar</sub>
 <p>Reservas, sala, comandas, cocina, carta con QR, caja y facturación en una sola herramienta.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MiguellCruzz/Shellys-Burgers"><img src="assets/proyecto-shellys.jpg" alt="Shelly&#x27;s Burgers"></a>
-<h3><a href="https://github.com/MiguellCruzz/Shellys-Burgers">Shelly&#x27;s Burgers</a></h3>
+<a href="https://github.com/MiguellCruzz/Escaparate-Shellys-Burgers"><img src="assets/proyecto-shellys.jpg" alt="Shelly&#x27;s Burgers"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Shellys-Burgers">Shelly&#x27;s Burgers</a></h3>
 <sub><b>Web para un cliente</b> · En producción</sub>
 <p>La web de una hamburguesería de Ciudad Real, con la carta completa, fotos, alérgenos y precios.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/MiguellCruzz/Timon"><img src="assets/proyecto-timon.jpg" alt="Timón"></a>
-<h3><a href="https://github.com/MiguellCruzz/Timon">Timón</a></h3>
+<a href="https://github.com/MiguellCruzz/Escaparate-Timon"><img src="assets/proyecto-timon.jpg" alt="Timón"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Timon">Timón</a></h3>
 <sub><b>Mi panel de gestión del negocio</b> · En uso a diario</sub>
 <p>Clientes, proyectos, tareas, facturas, CRM y anuncios en un solo sitio, con lo que hay que hacer hoy.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MiguellCruzz/BM-Pozuelo-Web"><img src="assets/proyecto-balonmano.jpg" alt="Club Balonmano Pozuelo"></a>
-<h3><a href="https://github.com/MiguellCruzz/BM-Pozuelo-Web">Club Balonmano Pozuelo</a></h3>
+<a href="https://github.com/MiguellCruzz/Escaparate-BM-Pozuelo-Web"><img src="assets/proyecto-balonmano.jpg" alt="Club Balonmano Pozuelo"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-BM-Pozuelo-Web">Club Balonmano Pozuelo</a></h3>
 <sub><b>Web y panel para un club de balonmano</b> · Proyecto de la carrera</sub>
 <p>Una web nueva para Las Espartanas, con un panel donde el club edita todo sin tocar código.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/MiguellCruzz/BiciMunicipal"><img src="assets/proyecto-bicimunicipal.jpg" alt="BiciMunicipal"></a>
-<h3><a href="https://github.com/MiguellCruzz/BiciMunicipal">BiciMunicipal</a></h3>
+<a href="https://github.com/MiguellCruzz/Escaparate-BiciMunicipal"><img src="assets/proyecto-bicimunicipal.jpg" alt="BiciMunicipal"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-BiciMunicipal">BiciMunicipal</a></h3>
 <sub><b>Alquiler de bicis eléctricas para ayuntamientos</b> · Trabajo de la carrera</sub>
 <p>Una web para el ciudadano, otra para el ayuntamiento, dos backends y un simulador que mueve las bicis por calles reales.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MiguellCruzz/Portfolio-3D"><img src="assets/proyecto-portfolio.jpg" alt="Mi portfolio"></a>
-<h3><a href="https://github.com/MiguellCruzz/Portfolio-3D">Mi portfolio</a></h3>
+<a href="https://github.com/MiguellCruzz/Escaparate-Portfolio-3D"><img src="assets/proyecto-portfolio.jpg" alt="Mi portfolio"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Portfolio-3D">Mi portfolio</a></h3>
 <sub><b>Web personal en 3D</b> · En producción</sub>
 <p>Mi cara que se convierte en Batman con un líquido que sigue al ratón, un teclado 3D con mis herramientas y mi trayectoria como un git log.</p>
 </td>
