@@ -8,23 +8,62 @@
 
 Fourth-year **Computer Engineering** student at the School of Computer Science in Ciudad Real (UCLM), specialising in Information Technology. I started at 18 automating things with n8n, and today I build software that real people use: a SaaS for restaurants about to launch, a burger restaurant's website live in production and the dashboard I use to run my business every day.
 
-The code of my projects is private, so each one has its own **showcase** with a video, screenshots, its architecture and how it's organised (written in Spanish). If you're hiring, I'll give you access.
-
+<p align="center">
 <a href="https://portfolio-miguellcruzz.vercel.app/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-portfolio-oscuro-en.png"><img src="assets/boton-portfolio-claro-en.png" alt="Portfolio" height="44"></picture></a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-en.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-cv-oscuro-en.png"><img src="assets/boton-cv-claro-en.png" alt="CV" height="44"></picture></a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/miguellcruzz-7b6874378"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro-en.png"><img src="assets/boton-linkedin-claro-en.png" alt="LinkedIn" height="44"></picture></a>
-<a href="mailto:miguel.digitaltech.ai@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-email-oscuro-en.png"><img src="assets/boton-email-claro-en.png" alt="Email" height="44"></picture></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-proyectos-oscuro-en.png"><img src="assets/titulo-proyectos-claro-en.png" alt="Projects" width="100%"></picture>
 
-<p>
-<a href="https://github.com/MiguellCruzz/Escaparate-Reserva360"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-reserva360-oscuro-en.webp"><img src="assets/tarjeta-reserva360-claro-en.webp" alt="Reserva360 · SaaS for restaurants, About to launch. Bookings, floor plan, orders, kitchen, QR menu, till and invoicing in a single tool." width="49%"></picture></a>
-<a href="https://github.com/MiguellCruzz/Escaparate-Shellys-Burgers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-shellys-oscuro-en.webp"><img src="assets/tarjeta-shellys-claro-en.webp" alt="Shelly's Burgers · Website for a client, Live. The website of a burger restaurant in Ciudad Real, with its full menu, photos, allergens and prices." width="49%"></picture></a>
-<a href="https://github.com/MiguellCruzz/Escaparate-Timon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-timon-oscuro-en.webp"><img src="assets/tarjeta-timon-claro-en.webp" alt="Timón · My business management dashboard, Used every day. Clients, projects, tasks, invoices, CRM and ads in one place, with what needs doing today." width="49%"></picture></a>
-<a href="https://github.com/MiguellCruzz/Escaparate-BM-Pozuelo-Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-balonmano-oscuro-en.webp"><img src="assets/tarjeta-balonmano-claro-en.webp" alt="Club Balonmano Pozuelo · Website and panel for a club, University project. A new website for Las Espartanas, with a panel where the club edits everything without touching code." width="49%"></picture></a>
-<a href="https://github.com/MiguellCruzz/Escaparate-BiciMunicipal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-bicimunicipal-oscuro-en.webp"><img src="assets/tarjeta-bicimunicipal-claro-en.webp" alt="BiciMunicipal · E-bikes for city councils, University coursework. One web app for citizens, another for the council, two backends and a simulator that moves the bikes through real streets." width="49%"></picture></a>
-<a href="https://github.com/MiguellCruzz/Escaparate-Portfolio-3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-portfolio-oscuro-en.webp"><img src="assets/tarjeta-portfolio-claro-en.webp" alt="My portfolio · 3D personal website, Live. My face turns into Batman with a liquid that follows the mouse, a 3D keyboard with my tools and my career as a git log." width="49%"></picture></a>
-</p>
+Each project has its own showcase with a video, screenshots, its architecture and how it's organised (written in Spanish). The code is private; if you're hiring, I'll give you access.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MiguellCruzz/Escaparate-Reserva360"><img src="assets/proyecto-reserva360-en.jpg" alt="Reserva360"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Reserva360">Reserva360</a></h3>
+<sub><b>SaaS for restaurants</b> · About to launch</sub>
+<p>Bookings, floor plan, orders, kitchen, QR menu, till and invoicing in a single tool.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MiguellCruzz/Escaparate-Shellys-Burgers"><img src="assets/proyecto-shellys-en.jpg" alt="Shelly&#x27;s Burgers"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Shellys-Burgers">Shelly&#x27;s Burgers</a></h3>
+<sub><b>Website for a client</b> · Live in production</sub>
+<p>The website of a burger restaurant in Ciudad Real, with its full menu, photos, allergens and prices.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MiguellCruzz/Escaparate-Timon"><img src="assets/proyecto-timon-en.jpg" alt="Timón"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Timon">Timón</a></h3>
+<sub><b>My business management dashboard</b> · Used every day</sub>
+<p>Clients, projects, tasks, invoices, CRM and ads in one place, with what needs doing today.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MiguellCruzz/Escaparate-BM-Pozuelo-Web"><img src="assets/proyecto-balonmano-en.jpg" alt="Club Balonmano Pozuelo"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-BM-Pozuelo-Web">Club Balonmano Pozuelo</a></h3>
+<sub><b>Website and admin panel for a handball club</b> · University project</sub>
+<p>A new website for Las Espartanas, with a panel where the club edits everything without touching code.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MiguellCruzz/Escaparate-BiciMunicipal"><img src="assets/proyecto-bicimunicipal-en.jpg" alt="BiciMunicipal"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-BiciMunicipal">BiciMunicipal</a></h3>
+<sub><b>E-bike rental for city councils</b> · University coursework</sub>
+<p>One web app for citizens, another for the council, two backends and a simulator that moves the bikes through real streets.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MiguellCruzz/Escaparate-Portfolio-3D"><img src="assets/proyecto-portfolio-en.jpg" alt="My portfolio"></a>
+<h3><a href="https://github.com/MiguellCruzz/Escaparate-Portfolio-3D">My portfolio</a></h3>
+<sub><b>3D personal website</b> · Live in production</sub>
+<p>My face turning into Batman with a liquid that follows the mouse, a 3D keyboard with my tools and my career as a git log.</p>
+</td>
+</tr>
+</table>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-herramientas-oscuro-en.png"><img src="assets/titulo-herramientas-claro-en.png" alt="Tools" width="100%"></picture>
 
@@ -42,4 +81,6 @@ The code of my projects is private, so each one has its own **showcase** with a 
 
 I'm looking for **an internship with my final-year project, or my first job**, from February 2027, in web development, integrations, cloud or automation. I'm based in Ciudad Real and can work on-site, hybrid or remotely. Email me at [miguel.digitaltech.ai@gmail.com](mailto:miguel.digitaltech.ai@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/miguellcruzz-7b6874378); my CV is [one click away](https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-en.pdf).
 
-<a href="https://portfolio-miguellcruzz.vercel.app/en"><img src="assets/pie-en.webp" alt="Miguel Cruz · Looking for an internship or my first job · miguel.digitaltech.ai@gmail.com" width="100%"></a>
+<br>
+
+<a href="https://portfolio-miguellcruzz.vercel.app/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pie-oscuro-en.webp"><img src="assets/pie-claro-en.webp" alt="Miguel Cruz · Looking for an internship or my first job · miguel.digitaltech.ai@gmail.com" width="100%"></picture></a>
