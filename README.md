@@ -17,6 +17,8 @@
   <img src="https://img.shields.io/badge/Ciudad%20Real-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ciudad Real">
 </p>
 
+<p align="center"><b>🇪🇸 Español</b> · <a href="https://github.com/MiguellCruzz/MiguellCruzz/blob/main/README.en.md">🇬🇧 English</a></p>
+
 ---
 
 ## 👋 Sobre mí
