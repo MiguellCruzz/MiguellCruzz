@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Ciudad%20Real-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ciudad Real">
 </p>
 
-<p align="center"><a id="espanol"></a><b>🇪🇸 Español</b> · <a href="#english">🇬🇧 English</a></p>
+<p align="center"><a id="espanol"></a><b>🇪🇸 Español</b> · <a href="#user-content-english">🇬🇧 English</a></p>
 
 ---
 
@@ -154,7 +154,7 @@ Cada proyecto tiene su escaparate con vídeo, capturas, arquitectura y cómo est
 
 ---
 
-<p align="center"><a id="english"></a><a href="#espanol">🇪🇸 Español</a> · <b>🇬🇧 English</b></p>
+<p align="center"><a id="english"></a><a href="#user-content-espanol">🇪🇸 Español</a> · <b>🇬🇧 English</b></p>
 
 <p align="center">
   <picture>
