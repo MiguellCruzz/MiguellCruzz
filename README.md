@@ -15,7 +15,7 @@ Estudiante de 4º de **Ingeniería Informática** en la ESI de Ciudad Real (UCLM
 &nbsp;&nbsp;&nbsp;
 <a href="https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-es.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-cv-oscuro.png"><img src="assets/boton-cv-claro.png" alt="Descargar CV" height="44"></picture></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/miguellcruzz-7b6874378"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro.png"><img src="assets/boton-linkedin-claro.png" alt="LinkedIn" height="44"></picture></a>
+<a href="https://www.linkedin.com/in/miguellcruzz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro.png"><img src="assets/boton-linkedin-claro.png" alt="LinkedIn" height="44"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-proyectos-oscuro.png"><img src="assets/titulo-proyectos-claro.png" alt="Proyectos" width="100%"></picture>
@@ -45,7 +45,7 @@ Cada proyecto tiene su escaparate con vídeo, capturas, arquitectura y cómo est
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-hablamos-oscuro.png"><img src="assets/titulo-hablamos-claro.png" alt="¿Hablamos?" width="100%"></picture>
 
-Busco **prácticas con TFG o mi primer empleo** desde febrero de 2027, en desarrollo web, integraciones, cloud o automatización. Estoy en Ciudad Real y puedo trabajar en presencial, en híbrido o en remoto. Escríbeme a [miguel.digitaltech.ai@gmail.com](mailto:miguel.digitaltech.ai@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/miguellcruzz-7b6874378); el CV está [a un clic](https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-es.pdf).
+Busco **prácticas con TFG o mi primer empleo** desde febrero de 2027, en desarrollo web, integraciones, cloud o automatización. Estoy en Ciudad Real y puedo trabajar en presencial, en híbrido o en remoto. Escríbeme a [miguel.digitaltech.ai@gmail.com](mailto:miguel.digitaltech.ai@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/miguellcruzz); el CV está [a un clic](https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-es.pdf).
 
 <br>
 

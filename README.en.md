@@ -15,7 +15,7 @@ Fourth-year **Computer Engineering** student at the School of Computer Science i
 &nbsp;&nbsp;&nbsp;
 <a href="https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-en.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-cv-oscuro-en.png"><img src="assets/boton-cv-claro-en.png" alt="CV" height="44"></picture></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/miguellcruzz-7b6874378"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro-en.png"><img src="assets/boton-linkedin-claro-en.png" alt="LinkedIn" height="44"></picture></a>
+<a href="https://www.linkedin.com/in/miguellcruzz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro-en.png"><img src="assets/boton-linkedin-claro-en.png" alt="LinkedIn" height="44"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-proyectos-oscuro-en.png"><img src="assets/titulo-proyectos-claro-en.png" alt="Projects" width="100%"></picture>
@@ -45,7 +45,7 @@ Each project has its own showcase with a video, screenshots, its architecture an
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-hablamos-oscuro-en.png"><img src="assets/titulo-hablamos-claro-en.png" alt="Let's talk" width="100%"></picture>
 
-I'm looking for **an internship with my final-year project, or my first job**, from February 2027, in web development, integrations, cloud or automation. I'm based in Ciudad Real and can work on-site, hybrid or remotely. Email me at [miguel.digitaltech.ai@gmail.com](mailto:miguel.digitaltech.ai@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/miguellcruzz-7b6874378); my CV is [one click away](https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-en.pdf).
+I'm looking for **an internship with my final-year project, or my first job**, from February 2027, in web development, integrations, cloud or automation. I'm based in Ciudad Real and can work on-site, hybrid or remotely. Email me at [miguel.digitaltech.ai@gmail.com](mailto:miguel.digitaltech.ai@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/miguellcruzz); my CV is [one click away](https://portfolio-miguellcruzz.vercel.app/cv/miguel-cruz-cv-en.pdf).
 
 <br>
 
